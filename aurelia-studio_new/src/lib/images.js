@@ -25,6 +25,13 @@ export const files = {
   //other
   'other-studio': ['other/studio.webp', 'White card model of a small pavilion on a plinth'],
   'other-library': ['other/library.webp', 'A brick wall crossed by a dark steel handrail'],
+  'other-1': ['other/1.jpg'],
+  'other-2': ['other/2.jpg'],
+  'other-3': ['other/3.jpg'],
+  'other-4': ['other/4.jpg'],
+  'other-5': ['other/5.jpg'],
+  'other-6': ['other/6.jpg'],
+  'other-7': ['other/7.jpg'],
   'library-cover': ['library-cover.3gaa3hyg9nfqb.webp', 'Two pale brick volumes against a clear sky'],
   'studio-drafting': ['studio-drafting.319dm00xsef3y.webp', 'An architect drawing at a timber desk under a lamp'],
   'studio-model-desk': ['studio-model-desk.2b_iz3y4ca4v1.webp', 'Architect working on a white model at a desk covered in tools'],

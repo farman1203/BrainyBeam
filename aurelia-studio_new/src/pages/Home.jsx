@@ -175,15 +175,7 @@ function Statement() {
 /* ═════════ 3. SERVICES ═════════ */
 const groups = [
   {
-    label: 'Create', items: [
-      { t: 'Branding & identity', d: 'Build a brand that stands out and stays in people’s minds.', img: 'labanista-collab' },
-      { t: 'Content creation', d: 'Engaging visuals and stories that connect and convert.', img: 'thicc-burger' },
-      { t: 'Social media management', d: 'Creative content and consistent management that builds community.', img: 'labanista-reel' },
-      { t: 'Events', d: 'Launches and on-ground moments that bring your brand to life.', img: 'labanista-shop' },
-    ]
-  },
-  {
-    label: 'Grow', items: [
+    label: 'Services', items: [
       { t: 'Digital marketing', d: 'Strategic campaigns that drive traffic, engagement and growth.', img: 'thicc-creative' },
       { t: 'Performance marketing', d: 'Data-driven advertising that delivers real results.', img: 'aeriq-car' },
       { t: 'Influencer marketing', d: 'The right creators and partnerships to put your brand in front of the right audience.', img: 'aeriq-desert' },
@@ -382,7 +374,7 @@ function Stats() {
 }
 
 /* ═════════ 7. LIFE — pinned horizontal gallery ═════════ */
-const life = ['aeriq-clay', 'thicc-burger', 'labanista-shop', 'aeriq-desert', 'thicc-creative', 'labanista-reel', 'aeriq-car']
+const life = ['other-1', 'aeriq-collab', 'other-3', 'other-4', 'other-5', 'other-6', 'other-7']
 
 function Life() {
   const root = useRef(null)

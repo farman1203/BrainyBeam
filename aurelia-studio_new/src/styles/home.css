@@ -522,7 +522,7 @@
   overflow: hidden;
   border-radius: 4px;
   background: var(--box);
-  height: clamp(240px, 42vh, 460px);
+  height: clamp(230px, 47vh, 460px);
 }
 
 .li0 {
