@@ -12,7 +12,7 @@ export default function Counter({ to, suffix = '', decimals = 0 }) {
     const st = ScrollTrigger.create({
       trigger: el, start: 'top 88%', once: true,
       onEnter: () => {
-        const o = { v: 0 }
+        const o = { v: 0 }  
         animate(o, { v: to, duration: 2400, ease: 'outExpo', onUpdate: () => { el.textContent = fmt(o.v) } })
       },
     })
